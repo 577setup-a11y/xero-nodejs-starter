@@ -119,7 +119,7 @@ Includes:
 - ✅ Free updates for 12 months
 - ✅ 7-day money-back guarantee
 
-[**→ Purchase on Gumroad**](https://bizsetup.gumroad.com/l/xero-integration-kit)
+[**→ Purchase on Gumroad**](https://rohanbuilds.gumroad.com/l/XeroIntegration)
 
 ---
 
@@ -158,6 +158,6 @@ Purchase includes commercial usage rights for the source code.
 
 ---
 
-**Built by [Rohan Dwivedi](https://bizsetup.gumroad.com)** • Developer who ships SaaS products in 24 hours
+**Built by [Rohan](https://rohanbuilds.gumroad.com/l/XeroIntegration)** • Developer who ships SaaS products in 24 hours
 
-[Purchase →](https://bizsetup.gumroad.com/l/xero-integration-kit) | [Email](mailto:biz.677.setup@gmail.com) | [More Products](https://bizsetup.gumroad.com)
+[Purchase →](https://rohanbuilds.gumroad.com/l/XeroIntegration) | [More Products](https://bizsetup.gumroad.com)
